@@ -2,6 +2,8 @@
 
 MLP neuron labelling and steering workbench for small LLMs (tested on **Qwen3.5** and **Gemma 4**). A browser UI and a streamable-HTTP **MCP** server share one loaded model and one SQLite database.
 
+This app exists to practice the theory laid out in https://already-clean.goodfire.com/ against local models.
+
 - **Steer:** Clamp or add to neurons vs. vanilla with shared sampling noise, or run single-neuron dose-response ladders.
 - **Analyze:** Per-token firings, text contrasts, upstream attribution (`explain`), and logit-difference trails (`why`).
 - **Label & test:** Separate positive/negative pole labels, corpus examples, weight neighbours, and hypothesis scoring (hit rate, false alarms, AUC).

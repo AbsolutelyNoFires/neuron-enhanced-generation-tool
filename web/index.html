@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neuron Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <header>
+    <h1><a href="#/" class="home">Neuron lab</a></h1>
+    <input id="search" type="search" placeholder="L3/N844, or search labels, notes, texts…" autocomplete="off">
+    <nav class="row">
+      <a href="#/analyze" class="navlink">Analyze</a>
+      <a href="#/texts" class="navlink">Texts</a>
+      <a href="#/steer" class="navlink">Steer</a>
+    </nav>
+    <span id="presence" class="small"></span>
+    <span id="model-info" class="muted"></span>
+  </header>
+  <main id="view"></main>
+  <div id="toast" role="status"></div>
+  <script src="lab.js"></script>
+</body>
+</html>

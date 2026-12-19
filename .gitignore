@@ -1,0 +1,38 @@
+# Data: corpus, reference index, calibration, lab database, logs
+data/
+
+# Private working notes & retired code
+idea.md
+NOTES.md
+PLAN.md
+retired/
+
+# Local settings & agent tooling
+.env
+.claude/
+
+# Local-only notebooks, ComfyUI nodes & ad-hoc scripts
+notebooks/
+notebook.sh
+notebook_mcp.sh
+comfy_nodes/
+tools/build_corpus.py
+tools/cases/
+tools/collab_check.py
+tools/convert_kern.py
+tools/import_session1.py
+tools/multilingual_shape.py
+tools/notebook_mcp.py
+tools/rescale_firings.py
+tools/test_server.sh
+tools/ui_check.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter runtime
+.ipynb_checkpoints/
+.jupyter_ystore.db
+.jupyter/
